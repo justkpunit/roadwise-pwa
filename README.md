@@ -29,3 +29,6 @@ React Native Web retains the original layout and logic. Icons use Lucide, file e
 
 ## 4.1 update
 Settings redesign only: theme selector, collapsible EV preferences, colored data actions and two-step reset. Keep the existing GitHub repository and URL to preserve access to local IndexedDB records. Back up before updating. Copy the updated project files into your existing checkout (keep .git), run npm.cmd install and npm.cmd run build, then commit and push. No database migration required.
+
+## 4.2 Smart Intelligence
+Copy src/App.jsx, src/Intelligence.jsx, src/intelligence.js, src/style.css and package.json into the 4.1 project. Back up first. Run npm.cmd run dev, then npm.cmd run build before deployment. Existing database schema is unchanged; intelligence preferences use an additional key in the existing preferences store. Intelligence preferences are device-local and not included in the existing JSON backup. Forecast uses complete recorded calendar months and weighted historical spending; the range is descriptive, not a calibrated confidence interval. Health score is a heuristic, not a diagnostic. The anomaly chart uses selectable bars rather than the proposed line plot. Forecast uses the latest complete months independently of the insight date filter. No new dependencies. Production build and iPhone testing not performed.
