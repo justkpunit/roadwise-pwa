@@ -1,3 +1,7 @@
+# Roadwise 5.0 Signature Edition
+
+Update from 4.1: replace src/App.jsx, src/style.css and package.json. Back up data first. Keep the same URL and .git folder. No new dependencies or database changes. Run npm.cmd run dev, then npm.cmd run build, then git add . / git commit / git push.
+
 # Roadwise 4.1 PWA
 Separate web port of Roadwise 3.6. Node.js 22 recommended. Original native project unchanged.
 

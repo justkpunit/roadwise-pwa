@@ -1,1 +1,23 @@
-{"name":"roadwise-pwa","version":"4.1.0","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview --host 0.0.0.0"},"dependencies":{"react":"18.3.1","react-dom":"18.3.1","react-native-web":"0.19.13","lucide-react":"^0.468.0","xlsx":"https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"},"devDependencies":{"vite":"^6.1.0","@vitejs/plugin-react":"^4.3.4","vite-plugin-pwa":"^0.21.1"}}
+{
+  "name": "roadwise-pwa",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native-web": "0.19.13",
+    "lucide-react": "^0.468.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "vite": "^6.1.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}
