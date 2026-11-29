@@ -1,3 +1,7 @@
+# Roadwise 4.3
+
+Upgrade from 4.1 Restored: replace src/App.jsx, src/icons.jsx and package.json. Keep your existing hosting URL and .git directory. Back up JSON first. Database roadwise-pwa is unchanged. Storage estimates apply to the website, not just this app. Backup reminders are in-app only; backup timestamp records download initiation, not confirmed file saving. Reports use selected vehicle and date range; Excel export includes all records. Custom dates remain inline.
+
 # Roadwise 4.1 PWA
 Separate web port of Roadwise 3.6. Node.js 22 recommended. Original native project unchanged.
 
@@ -29,6 +33,3 @@ React Native Web retains the original layout and logic. Icons use Lucide, file e
 
 ## 4.1 update
 Settings redesign only: theme selector, collapsible EV preferences, colored data actions and two-step reset. Keep the existing GitHub repository and URL to preserve access to local IndexedDB records. Back up before updating. Copy the updated project files into your existing checkout (keep .git), run npm.cmd install and npm.cmd run build, then commit and push. No database migration required.
-
-## 4.2 Smart Intelligence
-Copy src/App.jsx, src/Intelligence.jsx, src/intelligence.js, src/style.css and package.json into the 4.1 project. Back up first. Run npm.cmd run dev, then npm.cmd run build before deployment. Existing database schema is unchanged; intelligence preferences use an additional key in the existing preferences store. Intelligence preferences are device-local and not included in the existing JSON backup. Forecast uses complete recorded calendar months and weighted historical spending; the range is descriptive, not a calibrated confidence interval. Health score is a heuristic, not a diagnostic. The anomaly chart uses selectable bars rather than the proposed line plot. Forecast uses the latest complete months independently of the insight date filter. No new dependencies. Production build and iPhone testing not performed.
