@@ -7,3 +7,6 @@
 .rw-logo{display:grid;place-items:center;background:linear-gradient(145deg,#64a0ff,#3d27cf);box-shadow:inset 0 1px 2px #ffffff66;flex:none}.rw-header:not(.home-header) h1{left:48px;right:48px}.rw-header-right{width:36px}.rw-header h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 .rw-date-control{position:relative;display:block;min-height:37px;cursor:pointer}.rw-date-display{display:flex;align-items:center;justify-content:space-between;gap:7px;background:var(--panel);color:var(--text);border:1px solid #bfc7df;border-radius:8px;padding:8px 10px;min-height:37px;font-size:16px;font-weight:600}.dark .rw-date-display{border-color:var(--line)}.rw-date-control input[type=date]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}.rw-date-control input[type=date]::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:auto;height:auto;cursor:pointer}.rw-date-control:focus-within .rw-date-display{outline:2px solid #8863ee;outline-offset:1px}
+
+/* 4.5 navigation and analytics */
+.rw-fab.fuel-fab{background:linear-gradient(120deg,#009f29,#008134);box-shadow:0 4px 12px #00813455}.rw-bar{border:0}.rw-bar-item.active .rw-bar{outline:2px solid var(--text);outline-offset:2px}.rw-header.home-header .rw-wordmark{min-width:0}.rw-header.home-header .rw-wordmark b{white-space:nowrap}
