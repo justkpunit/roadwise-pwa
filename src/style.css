@@ -10,3 +10,10 @@
 
 /* 4.5 navigation and analytics */
 .rw-fab.fuel-fab{background:linear-gradient(120deg,#009f29,#008134);box-shadow:0 4px 12px #00813455}.rw-bar{border:0}.rw-bar-item.active .rw-bar{outline:2px solid var(--text);outline-offset:2px}.rw-header.home-header .rw-wordmark{min-width:0}.rw-header.home-header .rw-wordmark b{white-space:nowrap}
+
+
+/* 4.5.1 footer and vehicle image refinement */
+.rw-home-vehicle .rw-photo,.rw-garage-main .rw-photo{background:#fff;border:1px solid #edf0f8;box-shadow:inset 0 0 0 1px #f7f8fc;overflow:hidden}
+.rw-home-vehicle .rw-photo img,.rw-garage-main .rw-photo img{background:#fff}
+.dark .rw-home-vehicle .rw-photo,.dark .rw-garage-main .rw-photo{background:#f6f7fb;border-color:#e8ebf3;box-shadow:inset 0 0 0 1px #ffffffcc}
+.rw-brand-footer{font-weight:700}
